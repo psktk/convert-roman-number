@@ -1,8 +1,10 @@
 package roman
 
 func ToInt(s string) (i int) {
-	if s == "I" {
-		return 1
+	for _, r := range s {
+		if r == 'I' {
+			i++
+		}
 	}
-	return 2
+	return
 }

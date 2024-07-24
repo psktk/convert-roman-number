@@ -9,4 +9,5 @@ import (
 func TestToInt(t *testing.T) {
 	assert.Equal(t, 1, ToInt("I"))
 	assert.Equal(t, 2, ToInt("II"))
+	assert.Equal(t, 3, ToInt("III"))
 }
