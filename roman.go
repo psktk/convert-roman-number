@@ -1,5 +1,6 @@
 package roman
 
+// The map of Roman to Arabic numerals
 var m = map[rune]int{
 	'I': 1,
 	'V': 5,
@@ -9,16 +10,16 @@ var m = map[rune]int{
 }
 
 func ToInt(s string) (i int) {
-	var prev rune
+	var prev int
 	for _, r := range s {
 		i += m[r]
-		if (r == 'V' || r == 'X') && prev == 'I' {
+		if (r == 'V' || r == 'X') && prev == 1 {
 			i -= 2
 		}
-		if (r == 'L' || r == 'C') && prev == 'X' {
+		if (r == 'L' || r == 'C') && prev == 10 {
 			i -= 20
 		}
-		prev = r
+		prev = m[r]
 	}
 	return
 }
