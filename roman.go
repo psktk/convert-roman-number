@@ -1,22 +1,17 @@
 package roman
 
+var m = map[rune]int{
+	'I': 1,
+	'V': 5,
+	'X': 10,
+}
+
 func ToInt(s string) (i int) {
 	var prev rune
 	for _, r := range s {
-		if r == 'I' {
-			i++
-		}
-		if r == 'V' {
-			i += 5
-			if prev == 'I' {
-				i -= 2
-			}
-		}
-		if r == 'X' {
-			i += 10
-			if prev == 'I' {
-				i -= 2
-			}
+		i += m[r]
+		if (r == 'V' || r == 'X') && prev == 'I' {
+			i -= 2
 		}
 		prev = r
 	}
