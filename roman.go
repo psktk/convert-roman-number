@@ -11,14 +11,14 @@ var m = map[rune]int{
 	'M': 1000,
 }
 
-func ToInt(s string) (i int) {
+func ToArabic(roman string) (arabic int) {
 	var prev int
-	for _, r := range s {
+	for _, r := range roman {
 		var a = m[r] // Arabic number
-		i += a
+		arabic += a
 		// It will work if you make sure the input is correct.
 		if prev < a {
-			i -= 2 * prev
+			arabic -= 2 * prev
 		}
 		prev = a
 	}

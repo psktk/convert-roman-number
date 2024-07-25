@@ -6,7 +6,7 @@ import (
 	"github.com/stretchr/testify/assert"
 )
 
-func TestToInt(t *testing.T) {
+func TestToArabic(t *testing.T) {
 	for _, tc := range []struct {
 		input string
 		want  int
@@ -49,6 +49,6 @@ func TestToInt(t *testing.T) {
 		{input: "CM", want: 900},
 		{input: "M", want: 1000},
 	} {
-		assert.Equal(t, tc.want, ToInt(tc.input))
+		assert.Equal(t, tc.want, ToArabic(tc.input))
 	}
 }
