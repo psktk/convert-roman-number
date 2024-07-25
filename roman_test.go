@@ -19,6 +19,7 @@ func TestToInt(t *testing.T) {
 		{input: "VI", want: 6},
 		{input: "VII", want: 7},
 		{input: "VIII", want: 8},
+		{input: "IX", want: 9},
 		{input: "X", want: 10},
 	} {
 		assert.Equal(t, tc.want, ToInt(tc.input))
