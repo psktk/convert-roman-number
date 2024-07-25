@@ -16,14 +16,9 @@ func ToInt(s string) (i int) {
 	for _, r := range s {
 		var a = m[r] // Arabic number
 		i += a
-		if (a == 5 || a == 10) && prev == 1 {
-			i -= 2
-		}
-		if (a == 50 || a == 100) && prev == 10 {
-			i -= 20
-		}
-		if (a == 500 || a == 1000) && prev == 100 {
-			i -= 200
+		// It will work if you make sure the input is correct.
+		if prev < a {
+			i -= 2 * prev
 		}
 		prev = a
 	}
