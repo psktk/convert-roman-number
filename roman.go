@@ -15,7 +15,7 @@ func ToInt(s string) (i int) {
 		if (r == 'V' || r == 'X') && prev == 'I' {
 			i -= 2
 		}
-		if r == 'L' && prev == 'X' {
+		if (r == 'L' || r == 'C') && prev == 'X' {
 			i -= 20
 		}
 		prev = r
