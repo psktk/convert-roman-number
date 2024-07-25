@@ -7,13 +7,20 @@ import (
 )
 
 func TestToInt(t *testing.T) {
-	assert.Equal(t, 1, ToInt("I"))
-	assert.Equal(t, 2, ToInt("II"))
-	assert.Equal(t, 3, ToInt("III"))
-	assert.Equal(t, 4, ToInt("IV"))
-	assert.Equal(t, 5, ToInt("V"))
-	assert.Equal(t, 6, ToInt("VI"))
-	assert.Equal(t, 7, ToInt("VII"))
-	assert.Equal(t, 8, ToInt("VIII"))
-	assert.Equal(t, 10, ToInt("X"))
+	for _, tc := range []struct {
+		input string
+		want  int
+	}{
+		{input: "I", want: 1},
+		{input: "II", want: 2},
+		{input: "III", want: 3},
+		{input: "IV", want: 4},
+		{input: "V", want: 5},
+		{input: "VI", want: 6},
+		{input: "VII", want: 7},
+		{input: "VIII", want: 8},
+		{input: "X", want: 10},
+	} {
+		assert.Equal(t, tc.want, ToInt(tc.input))
+	}
 }
