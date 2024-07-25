@@ -12,14 +12,15 @@ var m = map[rune]int{
 func ToInt(s string) (i int) {
 	var prev int
 	for _, r := range s {
-		i += m[r]
-		if (r == 'V' || r == 'X') && prev == 1 {
+		var a = m[r] // Arabic number
+		i += a
+		if (a == 5 || a == 10) && prev == 1 {
 			i -= 2
 		}
-		if (r == 'L' || r == 'C') && prev == 10 {
+		if (a == 50 || a == 100) && prev == 10 {
 			i -= 20
 		}
-		prev = m[r]
+		prev = a
 	}
 	return
 }
