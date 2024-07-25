@@ -15,4 +15,5 @@ func TestToInt(t *testing.T) {
 	assert.Equal(t, 6, ToInt("VI"))
 	assert.Equal(t, 7, ToInt("VII"))
 	assert.Equal(t, 8, ToInt("VIII"))
+	assert.Equal(t, 10, ToInt("X"))
 }

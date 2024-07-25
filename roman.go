@@ -11,6 +11,9 @@ func ToInt(s string) (i int) {
 		if r == 'V' {
 			i += 5
 		}
+		if r == 'X' {
+			i += 10
+		}
 	}
 	return
 }
