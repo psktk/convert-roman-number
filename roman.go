@@ -4,6 +4,7 @@ var m = map[rune]int{
 	'I': 1,
 	'V': 5,
 	'X': 10,
+	'L': 50,
 }
 
 func ToInt(s string) (i int) {
