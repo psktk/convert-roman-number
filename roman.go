@@ -5,6 +5,9 @@ func ToInt(s string) (i int) {
 		if r == 'I' {
 			i++
 		}
+		if r == 'V' {
+			i += 5
+		}
 	}
 	return
 }
