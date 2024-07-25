@@ -22,7 +22,7 @@ func ToInt(s string) (i int) {
 		if (a == 50 || a == 100) && prev == 10 {
 			i -= 20
 		}
-		if a == 500 && prev == 100 {
+		if (a == 500 || a == 1000) && prev == 100 {
 			i -= 200
 		}
 		prev = a
