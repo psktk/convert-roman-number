@@ -17,9 +17,7 @@ export function toArabic(roman: string): number {
     const prevNum = raMap.get(prev)
     const num = raMap.get(r)
     arabic += num
-    if (num == 5 * prevNum || num == 10 * prevNum) {
-      arabic -= 2 * prevNum
-    }
+    arabic -= num == 5 * prevNum || num == 10 * prevNum ? 2 * prevNum : 0
     prev = r
   })
 
