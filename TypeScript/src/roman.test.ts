@@ -40,6 +40,7 @@ describe('Roman functions', () => {
     { roman: 'DC', arabic: 600 },
     { roman: 'DCC', arabic: 700 },
     { roman: 'DCCC', arabic: 800 },
+    { roman: 'CM', arabic: 900 },
     { roman: 'M', arabic: 1000 },
   ]
 
