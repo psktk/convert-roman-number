@@ -37,6 +37,9 @@ describe('Roman functions', () => {
     { roman: 'CCC', arabic: 300 },
     { roman: 'CD', arabic: 400 },
     { roman: 'D', arabic: 500 },
+    { roman: 'DC', arabic: 600 },
+    { roman: 'DCC', arabic: 700 },
+    { roman: 'DCCC', arabic: 800 },
   ]
 
   testCases.forEach((tc) => {
