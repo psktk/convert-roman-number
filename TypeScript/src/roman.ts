@@ -5,6 +5,7 @@ const romanArabicMap = new Map<string, number>([
   ['L', 50],
   ['C', 100],
   ['D', 500],
+  ['M', 1000],
 ])
 
 export function toArabic(roman: string): number {
