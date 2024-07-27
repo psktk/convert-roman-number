@@ -15,12 +15,14 @@ export function toArabic(roman: string): number {
 
   Array.from(roman).forEach((r) => {
     arabic += raMap.get(r)
+    const prevNum = raMap.get(prev)
+    const num = raMap.get(r)
     if (
-      ((raMap.get(r) == 5 || raMap.get(r) == 10) && raMap.get(prev) == 1) ||
-      ((raMap.get(r) == 50 || raMap.get(r) == 100) && raMap.get(prev) == 10) ||
-      ((raMap.get(r) == 500 || raMap.get(r) == 1000) && raMap.get(prev) == 100)
+      ((num == 5 || num == 10) && prevNum == 1) ||
+      ((num == 50 || num == 100) && prevNum == 10) ||
+      ((num == 500 || num == 1000) && prevNum == 100)
     ) {
-      arabic -= 2 * raMap.get(prev)
+      arabic -= 2 * prevNum
     }
     prev = r
   })
