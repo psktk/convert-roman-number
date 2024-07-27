@@ -27,6 +27,9 @@ describe('Roman functions', () => {
     { roman: 'XX', arabic: 20 },
     { roman: 'XXX', arabic: 30 },
     { roman: 'L', arabic: 50 },
+    { roman: 'LX', arabic: 60 },
+    { roman: 'LXX', arabic: 70 },
+    { roman: 'LXXX', arabic: 80 },
   ]
 
   testCases.forEach((tc) => {
