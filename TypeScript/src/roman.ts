@@ -15,13 +15,13 @@ export function toArabic(roman: string): number {
   Array.from(roman).forEach((r) => {
     arabic += romanArabicMap.get(r)
     if ((r == 'V' || r == 'X') && prev == 'I') {
-      arabic -= 2
+      arabic -= 2 * romanArabicMap.get(prev)
     }
     if ((r == 'L' || r == 'C') && prev == 'X') {
-      arabic -= 20
+      arabic -= 2 * romanArabicMap.get(prev)
     }
     if ((r == 'D' || r == 'M') && prev == 'C') {
-      arabic -= 200
+      arabic -= 2 * romanArabicMap.get(prev)
     }
     prev = r
   })
