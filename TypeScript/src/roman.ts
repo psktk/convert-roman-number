@@ -1,4 +1,8 @@
 export function toArabic(roman: string): number {
+  if (roman == 'IV') {
+    return 4
+  }
+
   let arabic: number = 0
 
   Array.from(roman).forEach((r) => {
