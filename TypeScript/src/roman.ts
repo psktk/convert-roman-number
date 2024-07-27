@@ -10,10 +10,7 @@ export function toArabic(roman: string): number {
 
   Array.from(roman).forEach((r) => {
     arabic += romanArabicMap.get(r)
-    if (r == 'V' && prev == 'I') {
-      arabic -= 2
-    }
-    if (r == 'X' && prev == 'I') {
+    if ((r == 'V' || r == 'X') && prev == 'I') {
       arabic -= 2
     }
     prev = r
