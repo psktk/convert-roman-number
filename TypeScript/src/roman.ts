@@ -19,6 +19,9 @@ export function toArabic(roman: string): number {
     if ((r == 'L' || r == 'C') && prev == 'X') {
       arabic -= 20
     }
+    if (r == 'D' && prev == 'C') {
+      arabic -= 200
+    }
     prev = r
   })
 
