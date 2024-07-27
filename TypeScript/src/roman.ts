@@ -12,6 +12,9 @@ export function toArabic(roman: string): number {
     if (r == 'V') {
       arabic += 5
     }
+    if (r == 'X') {
+      arabic += 10
+    }
   })
 
   return arabic

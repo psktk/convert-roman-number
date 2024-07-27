@@ -13,6 +13,7 @@ describe('Roman functions', () => {
     { roman: 'VI', arabic: 6 },
     { roman: 'VII', arabic: 7 },
     { roman: 'VIII', arabic: 8 },
+    { roman: 'X', arabic: 10 },
   ]
 
   testCases.forEach((tc) => {
