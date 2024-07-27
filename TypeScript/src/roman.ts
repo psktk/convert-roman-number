@@ -1,8 +1,4 @@
 export function toArabic(roman: string): number {
-  if (roman == 'IX') {
-    return 9
-  }
-
   let arabic: number = 0
   let prev: string
 
@@ -17,6 +13,9 @@ export function toArabic(roman: string): number {
       arabic += 5
     }
     if (r == 'X') {
+      if (prev == 'I') {
+        arabic -= 2
+      }
       arabic += 10
     }
     prev = r
