@@ -5,6 +5,9 @@ export function toArabic(roman: string): number {
     if (r == 'I') {
       arabic++
     }
+    if (r == 'V') {
+      arabic += 5
+    }
   })
 
   return arabic
