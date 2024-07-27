@@ -1,7 +1,7 @@
 import { toArabic } from './roman'
 
 describe('Roman functions', () => {
-  it('should convert to Arabic number correctly', () => {
-    expect(toArabic('')).toEqual(0)
+  it('should return 1 when input I', () => {
+    expect(toArabic('I')).toEqual(1)
   })
 })

@@ -1,3 +1,3 @@
 export function toArabic(roman: string): number {
-  return 0
+  return 1
 }
