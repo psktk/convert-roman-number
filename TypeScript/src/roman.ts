@@ -1,9 +1,11 @@
 export function toArabic(roman: string): number {
-  if (roman == 'I') {
-    return 1
-  }
-  if (roman == 'II') {
-    return 2
-  }
-  return 0
+  let arabic: number = 0
+
+  Array.from(roman).forEach((r) => {
+    if (r == 'I') {
+      arabic++
+    }
+  })
+
+  return arabic
 }

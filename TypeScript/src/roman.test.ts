@@ -8,4 +8,8 @@ describe('Roman functions', () => {
   it('should return 2 when input II', () => {
     expect(toArabic('II')).toEqual(2)
   })
+
+  it('should return 3 when input III', () => {
+    expect(toArabic('III')).toEqual(3)
+  })
 })
