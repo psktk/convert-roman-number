@@ -17,9 +17,13 @@ export function toArabic(roman: string): number {
     const prevNum = raMap.get(prev)
     const num = raMap.get(r)
     arabic += num
-    arabic -= num == 5 * prevNum || num == 10 * prevNum ? 2 * prevNum : 0
+    arabic -= isFiveOrTenTimes(num, prevNum) ? 2 * prevNum : 0
     prev = r
   })
 
   return arabic
+}
+
+function isFiveOrTenTimes(a: number, b: number) {
+  return a == 5 * b || a == 10 * b
 }
