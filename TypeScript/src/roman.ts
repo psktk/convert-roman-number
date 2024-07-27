@@ -16,9 +16,9 @@ export function toArabic(roman: string): number {
   Array.from(roman).forEach((r) => {
     arabic += raMap.get(r)
     if (
-      ((r == 'V' || r == 'X') && prev == 'I') ||
-      ((r == 'L' || r == 'C') && prev == 'X') ||
-      ((r == 'D' || r == 'M') && prev == 'C')
+      ((raMap.get(r) == 5 || raMap.get(r) == 10) && raMap.get(prev) == 1) ||
+      ((raMap.get(r) == 50 || raMap.get(r) == 100) && raMap.get(prev) == 10) ||
+      ((raMap.get(r) == 500 || raMap.get(r) == 1000) && raMap.get(prev) == 100)
     ) {
       arabic -= 2 * raMap.get(prev)
     }
