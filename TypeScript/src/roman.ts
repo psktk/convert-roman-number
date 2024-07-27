@@ -15,7 +15,7 @@ export function toArabic(roman: string): number {
     if ((r == 'V' || r == 'X') && prev == 'I') {
       arabic -= 2
     }
-    if (r == 'L' && prev == 'X') {
+    if ((r == 'L' || r == 'C') && prev == 'X') {
       arabic -= 20
     }
     prev = r
