@@ -30,8 +30,7 @@ function toArabic(roman) {
   return Array.from(roman).reduce((arabic, r, i, romans) => {
     const a = raMap.get(r)
     const prevA = raMap.get(romans[i - 1])
-    arabic += a
-    arabic -= isFiveOrTenTimes(a, prevA) ? 2 * prevA : 0
+    arabic += isFiveOrTenTimes(a, prevA) ? a - 2 * prevA : a
     return arabic
   }, 0)
 }
