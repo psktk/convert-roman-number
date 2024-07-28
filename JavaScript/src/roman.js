@@ -12,6 +12,9 @@ function toArabic(roman) {
     if (r == 'V') {
       arabic += 5
     }
+    if (r == 'X') {
+      arabic += 10
+    }
   })
 
   return arabic
