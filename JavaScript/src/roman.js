@@ -28,7 +28,7 @@ function toArabic(roman) {
     if ((r == 'L' || r == 'C') && prevR == 'X') {
       arabic -= 20
     }
-    if (r == 'D' && prevR == 'C') {
+    if ((r == 'D' || r == 'M') && prevR == 'C') {
       arabic -= 200
     }
     prevR = r
