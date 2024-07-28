@@ -15,6 +15,7 @@ describe('Roman functions', () => {
     { roman: 'XI', arabic: 11 },
     { roman: 'XII', arabic: 12 },
     { roman: 'XIII', arabic: 13 },
+    { roman: 'XIV', arabic: 14 },
     { roman: 'XV', arabic: 15 },
     { roman: 'XVI', arabic: 16 },
     { roman: 'XVII', arabic: 17 },

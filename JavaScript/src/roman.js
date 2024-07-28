@@ -13,17 +13,19 @@ const raMap = new Map([
  * @returns The converted Arabic number.
  */
 function toArabic(roman) {
-  if (roman == 'IV') {
-    return 4
-  }
   if (roman == 'IX') {
     return 9
   }
 
   let arabic = 0
+  let prevR
 
   Array.from(roman).forEach((r) => {
     arabic += raMap.get(r)
+    if (r == 'V' && prevR == 'I') {
+      arabic -= 2
+    }
+    prevR = r
   })
 
   return arabic
