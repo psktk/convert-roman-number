@@ -12,6 +12,14 @@ describe('Roman functions', () => {
     { roman: 'VIII', arabic: 8 },
     { roman: 'IX', arabic: 9 },
     { roman: 'X', arabic: 10 },
+    { roman: 'XI', arabic: 11 },
+    { roman: 'XII', arabic: 12 },
+    { roman: 'XIII', arabic: 13 },
+    { roman: 'XV', arabic: 15 },
+    { roman: 'XVI', arabic: 16 },
+    { roman: 'XVII', arabic: 17 },
+    { roman: 'XVIII', arabic: 18 },
+    { roman: 'XX', arabic: 20 },
   ].forEach((tc) => {
     it(`should return ${tc.arabic} when input ${tc.roman}`, () => {
       expect(toArabic(tc.roman)).toBe(tc.arabic)
