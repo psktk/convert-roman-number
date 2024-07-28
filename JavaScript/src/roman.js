@@ -24,9 +24,7 @@ function toArabic(roman) {
     const a = raMap.get(r) // Arabic value of current Roman numeral
     const prevA = raMap.get(prevR) // Arabic value of previous Roman numeral
     arabic += a
-    if (a == 5 * prevA || a == 10 * prevA) {
-      arabic -= 2 * prevA
-    }
+    arabic -= a == 5 * prevA || a == 10 * prevA ? 2 * prevA : 0
     prevR = r
   })
 
