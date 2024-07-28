@@ -2,6 +2,9 @@ function toArabic(roman) {
   if (roman == 'IV') {
     return 4
   }
+  if (roman == 'IX') {
+    return 9
+  }
 
   let arabic = 0
 
