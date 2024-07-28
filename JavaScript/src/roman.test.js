@@ -27,6 +27,7 @@ describe('Roman functions', () => {
     { roman: 'LX', arabic: 60 },
     { roman: 'LXX', arabic: 70 },
     { roman: 'LXXX', arabic: 80 },
+    { roman: 'C', arabic: 100 },
   ].forEach((tc) => {
     it(`should return ${tc.arabic} when input ${tc.roman}`, () => {
       expect(toArabic(tc.roman)).toBe(tc.arabic)
