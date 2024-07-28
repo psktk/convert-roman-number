@@ -21,15 +21,16 @@ function toArabic(roman) {
   let prevR
 
   Array.from(roman).forEach((r) => {
-    let prevA = raMap.get(prevR) // previous Arabic value of Roman numeral
-    arabic += raMap.get(r)
-    if ((r == 'V' || r == 'X') && prevA == 1) {
+    const a = raMap.get(r) // Arabic value of current Roman numeral
+    const prevA = raMap.get(prevR) // Arabic value of previous Roman numeral
+    arabic += a
+    if ((a == 5 || a == 10) && prevA == 1) {
       arabic -= 2
     }
-    if ((r == 'L' || r == 'C') && prevA == 10) {
+    if ((a == 50 || a == 100) && prevA == 10) {
       arabic -= 20
     }
-    if ((r == 'D' || r == 'M') && prevA == 100) {
+    if ((a == 500 || a == 1000) && prevA == 100) {
       arabic -= 200
     }
     prevR = r
