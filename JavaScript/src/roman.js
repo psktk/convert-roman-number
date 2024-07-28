@@ -1,11 +1,13 @@
 function toArabic(roman) {
-  if (roman == 'I') {
-    return 1
-  }
-  if (roman == 'II') {
-    return 2
-  }
-  return 0
+  let arabic = 0
+
+  Array.from(roman).forEach((r) => {
+    if (r == 'I') {
+      arabic += 1
+    }
+  })
+
+  return arabic
 }
 
 module.exports = toArabic
