@@ -12,6 +12,16 @@ const raMap = new Map([
 ])
 
 /**
+ *
+ * @param {number} a
+ * @param {number} b
+ * @returns A boolean indicating if `a` is five or ten times of `b` or not.
+ */
+function isFiveOrTenTimes(a, b) {
+  return a == 5 * b || a == 10 * b
+}
+
+/**
  * Converts Roman to Arabic number.
  * @param {string} roman The Roman number.
  * @returns The converted Arabic number.
@@ -24,7 +34,7 @@ function toArabic(roman) {
     const a = raMap.get(r) // Arabic value of current Roman numeral
     const prevA = raMap.get(prevR) // Arabic value of previous Roman numeral
     arabic += a
-    arabic -= a == 5 * prevA || a == 10 * prevA ? 2 * prevA : 0
+    arabic -= isFiveOrTenTimes(a, prevA) ? 2 * prevA : 0
     prevR = r
   })
 
