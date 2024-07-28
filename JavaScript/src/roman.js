@@ -27,18 +27,13 @@ function isFiveOrTenTimes(a, b) {
  * @returns The converted Arabic number.
  */
 function toArabic(roman) {
-  let arabic = 0
-  let prevR
-
-  Array.from(roman).forEach((r) => {
-    const a = raMap.get(r) // Arabic value of current Roman numeral
-    const prevA = raMap.get(prevR) // Arabic value of previous Roman numeral
+  return Array.from(roman).reduce((arabic, r, i, romans) => {
+    const a = raMap.get(r)
+    const prevA = raMap.get(romans[i - 1])
     arabic += a
     arabic -= isFiveOrTenTimes(a, prevA) ? 2 * prevA : 0
-    prevR = r
-  })
-
-  return arabic
+    return arabic
+  }, 0)
 }
 
 module.exports = toArabic
