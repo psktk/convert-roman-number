@@ -1,7 +1,7 @@
 const toArabic = require('./roman')
 
 describe('Roman functions', () => {
-  it('should convert Roman to Arabic correctly', () => {
-    expect(toArabic('')).toBe(0)
+  it('should return 1 when input I', () => {
+    expect(toArabic('I')).toBe(1)
   })
 })

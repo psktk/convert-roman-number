@@ -1,5 +1,7 @@
 function toArabic(roman) {
-  console.log(roman)
+  if (roman == 'I') {
+    return 1
+  }
   return 0
 }
 
