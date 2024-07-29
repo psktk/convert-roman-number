@@ -27,6 +27,7 @@ class TestRoman(unittest.TestCase):
             ["XIX", 19],
             ["XX", 20],
             ["XXX", 30],
+            ["XL", 40],
             ["L", 50],
             ["LX", 60],
             ["LXX", 70],
