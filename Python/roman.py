@@ -1,4 +1,5 @@
 r2a = {
+    "": 0,
     "I": 1,
     "V": 5,
     "X": 10,
@@ -15,12 +16,13 @@ def to_arabic(roman):
 
     for r in roman:
         a = r2a[r]
+        prevA = r2a[prevR]
         arabic += a
-        if (a == 5 or a == 10) and prevR == "I":
+        if (a == 5 or a == 10) and prevA == 1:
             arabic -= 2
-        if (a == 50 or a == 100) and prevR == "X":
+        if (a == 50 or a == 100) and prevA == 10:
             arabic -= 20
-        if (a == 500 or a == 1000) and prevR == "C":
+        if (a == 500 or a == 1000) and prevA == 100:
             arabic -= 200
         prevR = r
 
