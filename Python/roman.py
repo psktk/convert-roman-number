@@ -1,3 +1,5 @@
+from functools import reduce
+
 r2a = {
     "": 0,
     "I": 1,
@@ -11,13 +13,11 @@ r2a = {
 
 
 def to_arabic(roman):
-    arabic = 0
-    prevR = ""
-
-    for r in roman:
+    def reducer(acc, r):
+        prevR, arabic = acc
         a = r2a[r]
         prevA = r2a[prevR]
         arabic += a if prevA >= a else a - 2 * prevA
-        prevR = r
+        return r, arabic
 
-    return arabic
+    return reduce(reducer, roman, ("", 0))[1]
