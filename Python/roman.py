@@ -14,12 +14,13 @@ def to_arabic(roman):
     prevR = ""
 
     for r in roman:
-        arabic += r2a[r]
-        if (r == "V" or r == "X") and prevR == "I":
+        a = r2a[r]
+        arabic += a
+        if (a == 5 or a == 10) and prevR == "I":
             arabic -= 2
-        if (r == "L" or r == "C") and prevR == "X":
+        if (a == 50 or a == 100) and prevR == "X":
             arabic -= 20
-        if (r == "D" or r == "M") and prevR == "C":
+        if (a == 500 or a == 1000) and prevR == "C":
             arabic -= 200
         prevR = r
 
