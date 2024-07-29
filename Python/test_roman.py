@@ -15,6 +15,9 @@ class TestRoman(unittest.TestCase):
             ["VII", 7],
             ["VIII", 8],
             ["X", 10],
+            ["XI", 11],
+            ["XII", 12],
+            ["XIII", 13],
         ]:
             self.assertEqual(
                 to_arabic(roman),
