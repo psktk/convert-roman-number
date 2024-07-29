@@ -23,6 +23,7 @@ class TestRoman(unittest.TestCase):
             ["XVI", 16],
             ["XVII", 17],
             ["XVIII", 18],
+            ["XX", 20],
         ]:
             self.assertEqual(
                 to_arabic(roman),
