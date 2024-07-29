@@ -7,9 +7,7 @@ def to_arabic(roman):
 
     for r in roman:
         arabic += r2a[r]
-        if r == "V" and prevR == "I":
-            arabic -= 2
-        if r == "X" and prevR == "I":
+        if (r == "V" or r == "X") and prevR == "I":
             arabic -= 2
         prevR = r
 
