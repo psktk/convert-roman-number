@@ -1,6 +1,4 @@
 def to_arabic(roman):
-    if roman == "IX":
-        return 9
     arabic = 0
     prevR = ""
 
@@ -13,6 +11,8 @@ def to_arabic(roman):
                 arabic -= 2
         if r == "X":
             arabic += 10
+            if prevR == "I":
+                arabic -= 2
         prevR = r
 
     return arabic
