@@ -37,6 +37,9 @@ class TestRoman(unittest.TestCase):
             ["CC", 200],
             ["CCC", 300],
             ["D", 500],
+            ["DC", 600],
+            ["DCC", 700],
+            ["DCCC", 800],
         ]:
             self.assertEqual(
                 to_arabic(roman),
