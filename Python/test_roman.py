@@ -36,6 +36,7 @@ class TestRoman(unittest.TestCase):
             ["C", 100],
             ["CC", 200],
             ["CCC", 300],
+            ["CD", 400],
             ["D", 500],
             ["DC", 600],
             ["DCC", 700],
@@ -44,7 +45,7 @@ class TestRoman(unittest.TestCase):
             self.assertEqual(
                 to_arabic(roman),
                 arabic,
-                "when input {} should return {}".format(roman, arabic),
+                f"when input {roman} should return {arabic}",
             )
 
 

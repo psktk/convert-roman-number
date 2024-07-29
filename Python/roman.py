@@ -11,6 +11,8 @@ def to_arabic(roman):
             arabic -= 2
         if (r == "L" or r == "C") and prevR == "X":
             arabic -= 20
+        if r == "D" and prevR == "C":
+            arabic -= 200
         prevR = r
 
     return arabic
