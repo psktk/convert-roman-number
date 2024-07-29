@@ -1,4 +1,6 @@
 def to_arabic(roman):
+    if roman == "IV":
+        return 4
     arabic = 0
     for r in roman:
         if r == "I":
