@@ -18,9 +18,7 @@ def to_arabic(roman):
         a = r2a[r]
         prevA = r2a[prevR]
         arabic += a
-        if (a == 5 * prevA or a == 10 * prevA) and (
-            prevA == 1 or prevA == 10 or prevA == 100
-        ):
+        if prevA < a:
             arabic -= 2 * prevA
         prevR = r
 
