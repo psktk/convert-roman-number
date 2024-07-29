@@ -1,6 +1,6 @@
 def to_arabic(roman):
-    if roman == "I":
-        return 1
-    if roman == "II":
-        return 2
-    return 0
+    arabic = 0
+    for r in roman:
+        if r == "I":
+            arabic += 1
+    return arabic
