@@ -1,20 +1,14 @@
 package roman
 
 func ToArabic(roman string) int {
-	if roman == "I" {
-		return 1
+	i := 0
+	for _, r := range roman {
+		if r == 'I' {
+			i++
+		}
+		if r == 'V' {
+			i += 5
+		}
 	}
-	if roman == "II" {
-		return 2
-	}
-	if roman == "III" {
-		return 3
-	}
-	if roman == "V" {
-		return 5
-	}
-	if roman == "VI" {
-		return 6
-	}
-	return 0
+	return i
 }
