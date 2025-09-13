@@ -11,4 +11,13 @@ func TestToArabic(t *testing.T) {
 			t.Errorf("got %d, want %d", got, want)
 		}
 	})
+
+	t.Run("should return 2 for II", func(t *testing.T) {
+		got := ToArabic("II")
+		want := 2
+
+		if got != want {
+			t.Errorf("got %d, want %d", got, want)
+		}
+	})
 }
