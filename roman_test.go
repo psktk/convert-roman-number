@@ -23,6 +23,7 @@ func TestToArabic(t *testing.T) {
 		{"XI", 11},
 		{"XII", 12},
 		{"XIII", 13},
+		{"XIV", 14},
 		{"XV", 15},
 		{"XVI", 16},
 		{"XVII", 17},
