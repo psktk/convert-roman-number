@@ -14,6 +14,10 @@ func TestToArabic(t *testing.T) {
 	t.Run("should return 3 for III", func(t *testing.T) {
 		assertEqual(t, ToArabic("III"), 3)
 	})
+
+	t.Run("should return 5 for V", func(t *testing.T) {
+		assertEqual(t, ToArabic("V"), 5)
+	})
 }
 
 func assertEqual(t *testing.T, got, want int) {
