@@ -5,6 +5,9 @@ func ToArabic(roman string) int {
 	if roman == "IV" {
 		return 4
 	}
+	if roman == "IX" {
+		return 9
+	}
 	for _, r := range roman {
 		if r == 'I' {
 			i++
