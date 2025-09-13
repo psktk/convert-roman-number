@@ -4,24 +4,15 @@ import "testing"
 
 func TestToArabic(t *testing.T) {
 	t.Run("should return 1 for I", func(t *testing.T) {
-		got := ToArabic("I")
-		want := 1
-
-		assertEqual(t, got, want)
+		assertEqual(t, ToArabic("I"), 1)
 	})
 
 	t.Run("should return 2 for II", func(t *testing.T) {
-		got := ToArabic("II")
-		want := 2
-
-		assertEqual(t, got, want)
+		assertEqual(t, ToArabic("II"), 2)
 	})
 
 	t.Run("should return 3 for III", func(t *testing.T) {
-		got := ToArabic("III")
-		want := 3
-
-		assertEqual(t, got, want)
+		assertEqual(t, ToArabic("III"), 3)
 	})
 }
 
