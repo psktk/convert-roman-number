@@ -12,6 +12,9 @@ func ToArabic(roman string) int {
 		if r == 'V' {
 			i += 5
 		}
+		if r == 'X' {
+			i += 10
+		}
 	}
 	return i
 }
