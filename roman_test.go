@@ -1,27 +1,27 @@
 package roman
 
-import "testing"
+import (
+	"fmt"
+	"testing"
+)
 
 func TestToArabic(t *testing.T) {
-	t.Run("should return 1 for I", func(t *testing.T) {
-		assertEqual(t, ToArabic("I"), 1)
-	})
+	cases := []struct {
+		roman string
+		want  int
+	}{
+		{"I", 1},
+		{"II", 2},
+		{"III", 3},
+		{"V", 5},
+		{"VI", 6},
+	}
 
-	t.Run("should return 2 for II", func(t *testing.T) {
-		assertEqual(t, ToArabic("II"), 2)
-	})
-
-	t.Run("should return 3 for III", func(t *testing.T) {
-		assertEqual(t, ToArabic("III"), 3)
-	})
-
-	t.Run("should return 5 for V", func(t *testing.T) {
-		assertEqual(t, ToArabic("V"), 5)
-	})
-
-	t.Run("should return 6 for VI", func(t *testing.T) {
-		assertEqual(t, ToArabic("VI"), 6)
-	})
+	for _, c := range cases {
+		t.Run(fmt.Sprintf("should return %d for %s", c.want, c.roman), func(t *testing.T) {
+			assertEqual(t, ToArabic(c.roman), c.want)
+		})
+	}
 }
 
 func assertEqual(t *testing.T, got, want int) {
