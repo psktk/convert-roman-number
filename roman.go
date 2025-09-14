@@ -16,8 +16,8 @@ func ToArabic(roman string) int {
 		if prevVal == 1 && (value[r] == 5 || value[r] == 10) {
 			i -= 2
 		}
-		if prevVal == 10 && (value[r] == 50 || value[r] == 100) {
-			i -= 20
+		if prevVal == 10 && (value[r] == 5*prevVal || value[r] == 10*prevVal) {
+			i -= 2 * prevVal
 		}
 		i += value[r]
 		prev = r
