@@ -46,6 +46,40 @@ func TestToArabic(t *testing.T) {
 	}
 }
 
+func TestCalc(t *testing.T) {
+	t.Run("should return the value when previous is zero", func(t *testing.T) {
+		assertEqual(t, calc(0, 'I'), 1)
+		assertEqual(t, calc(0, 'V'), 5)
+		assertEqual(t, calc(0, 'X'), 10)
+		assertEqual(t, calc(0, 'L'), 50)
+		assertEqual(t, calc(0, 'C'), 100)
+	})
+
+	t.Run("should return the value when the current is smaller or equal to the previous", func(t *testing.T) {
+		assertEqual(t, calc('I', 'I'), 1)
+		assertEqual(t, calc('V', 'I'), 1)
+		assertEqual(t, calc('X', 'V'), 5)
+		assertEqual(t, calc('L', 'X'), 10)
+		assertEqual(t, calc('C', 'L'), 50)
+	})
+
+	t.Run("should return 3 when prev is I and current is V", func(t *testing.T) {
+		assertEqual(t, calc('I', 'V'), 3)
+	})
+
+	t.Run("should return 8 when prev is I and current is X", func(t *testing.T) {
+		assertEqual(t, calc('I', 'X'), 8)
+	})
+
+	t.Run("should return 30 when prev is X and current is L", func(t *testing.T) {
+		assertEqual(t, calc('X', 'L'), 30)
+	})
+
+	t.Run("should return 80 when prev is X and current is C", func(t *testing.T) {
+		assertEqual(t, calc('X', 'C'), 80)
+	})
+}
+
 func assertEqual(t *testing.T, got, want int) {
 	if got != want {
 		t.Errorf("got %d, want %d", got, want)
