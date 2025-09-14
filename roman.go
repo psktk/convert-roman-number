@@ -1,5 +1,13 @@
 package roman
 
+var value = map[rune]int{
+	'I': 1,
+	'V': 5,
+	'X': 10,
+	'L': 50,
+	'C': 100,
+}
+
 func ToArabic(roman string) int {
 	i := 0
 	var prev rune
@@ -10,21 +18,7 @@ func ToArabic(roman string) int {
 		if prev == 'X' && (r == 'L' || r == 'C') {
 			i -= 20
 		}
-		if r == 'I' {
-			i++
-		}
-		if r == 'V' {
-			i += 5
-		}
-		if r == 'X' {
-			i += 10
-		}
-		if r == 'L' {
-			i += 50
-		}
-		if r == 'C' {
-			i += 100
-		}
+		i += value[r]
 		prev = r
 	}
 	return i
