@@ -7,8 +7,8 @@ import (
 
 func TestToArabic(t *testing.T) {
 	cases := []struct {
-		roman string
-		want  int
+		roman  string
+		arabic int
 	}{
 		{"I", 1},
 		{"II", 2},
@@ -34,8 +34,8 @@ func TestToArabic(t *testing.T) {
 	}
 
 	for _, c := range cases {
-		t.Run(fmt.Sprintf("should return %d for %s", c.want, c.roman), func(t *testing.T) {
-			assertEqual(t, ToArabic(c.roman), c.want)
+		t.Run(fmt.Sprintf("should return %d for %s", c.arabic, c.roman), func(t *testing.T) {
+			assertEqual(t, ToArabic(c.roman), c.arabic)
 		})
 	}
 }
