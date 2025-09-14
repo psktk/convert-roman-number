@@ -14,15 +14,15 @@ func ToArabic(roman string) int {
 	for _, r := range roman {
 		prevVal := value[prev]
 		val := value[r]
-		add(prevVal, val, &i)
+		i += add(prevVal, val)
 		prev = r
 	}
 	return i
 }
 
-func add(prevVal, val int, i *int) {
+func add(prevVal, val int) int {
 	if val == 5*prevVal || val == 10*prevVal {
-		*i -= 2 * prevVal
+		return val - 2*prevVal
 	}
-	*i += val
+	return val
 }
