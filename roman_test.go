@@ -31,6 +31,9 @@ func TestToArabic(t *testing.T) {
 		{"XIX", 19},
 		{"XX", 20},
 		{"L", 50},
+		{"LX", 60},
+		{"LXX", 70},
+		{"LXXX", 80},
 	}
 
 	for _, c := range cases {
