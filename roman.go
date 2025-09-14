@@ -13,10 +13,7 @@ func ToArabic(roman string) int {
 	var prev rune
 	for _, r := range roman {
 		prevVal := value[prev]
-		if prevVal == 1 && (value[r] == 5 || value[r] == 10) {
-			i -= 2
-		}
-		if prevVal == 10 && (value[r] == 5*prevVal || value[r] == 10*prevVal) {
+		if value[r] == 5*prevVal || value[r] == 10*prevVal {
 			i -= 2 * prevVal
 		}
 		i += value[r]
