@@ -3,14 +3,8 @@ package roman
 func ToArabic(roman string) int {
 	i := 0
 	var prev rune
-	if roman == "IX" {
-		return 9
-	}
-	if roman == "XIX" {
-		return 19
-	}
 	for _, r := range roman {
-		if prev == 'I' && r == 'V' {
+		if prev == 'I' && (r == 'V' || r == 'X') {
 			i -= 2
 		}
 		if r == 'I' {
