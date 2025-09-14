@@ -19,6 +19,9 @@ func ToArabic(roman string) int {
 		if r == 'L' {
 			i += 50
 		}
+		if r == 'C' {
+			i += 100
+		}
 		prev = r
 	}
 	return i
