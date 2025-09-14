@@ -7,7 +7,7 @@ func ToArabic(roman string) int {
 		if prev == 'I' && (r == 'V' || r == 'X') {
 			i -= 2
 		}
-		if prev == 'X' && r == 'L' {
+		if prev == 'X' && (r == 'L' || r == 'C') {
 			i -= 20
 		}
 		if r == 'I' {
